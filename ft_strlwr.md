@@ -2,4 +2,4 @@
 :-----|:-----
 **Input**|String
 **Output**|String
-**Description**|Convert a given string into lowercase
+**Description**|Converts a given string into lowercase
