@@ -2,4 +2,4 @@
 :-----|:-----
 **Input**|String
 **Output**|String
-**Description**|Reverse the given string
+**Description**|Reverses the given string
